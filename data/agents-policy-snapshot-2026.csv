@@ -1,0 +1,19 @@
+slug,name,tier,service_fee_policy,free_storage_days,free_qc_photos,customs_fee_note,payment_methods_count,verified_at,reference_url
+kakobuy,KakoBuy,T1,"0% on Taobao/Tmall/JD/1688",180,"3","~8 CNY flat declaration per parcel; fuel surcharge 0 USD",5,2026-04-12,https://maisonlooks.com/en/spreadsheet/kakobuy
+cnfans,CNFans,T1,"No separate service-fee rate published",60,"3-5","Declared value min 30% capped at 135 USD",2,2026-04-12,https://maisonlooks.com/en/spreadsheet/cnfans
+acbuy,ACBuy,T1,"0% standard; 10 CNY/item on special platforms",90,"3-5","10-30 CNY customs + 8 CNY warehouse fee inside shipping",15,2026-04-13,https://maisonlooks.com/en/spreadsheet/acbuy
+superbuy,Superbuy,T1,"0% standard; 20 CNY flat on Xianyu; 10% (10-20 CNY) unlisted",90,"3","Itemized inside shipping quote",8,2026-04-12,https://maisonlooks.com/en/spreadsheet/superbuy
+oopbuy,OopBuy,T1,"0% official zero-commission policy",90,"unpublished","~8 CNY per parcel (line dependent)",4,2026-04-13,https://maisonlooks.com/en/spreadsheet/oopbuy
+litbuy,LitBuy,T1,"0% advertised shopping agent service",90,"unpublished","Generally 10 CNY declaration per parcel",10,2026-04-13,https://maisonlooks.com/en/spreadsheet/litbuy
+cssbuy,CSSBuy,T1,"10% standard (VIP tiers 8% / 7% / 6%)",90,"unpublished","Line dependent (not flat published)",10,2026-04-13,https://maisonlooks.com/en/spreadsheet/cssbuy
+sugargoo,Sugargoo,T1,"Not itemized separately",100,"7 (5 product + 2 parcel)","Line dependent (not flat published)",6,2026-04-13,https://maisonlooks.com/en/spreadsheet/sugargoo
+allchinabuy,AllChinaBuy,T2,"0% on Taobao/Tmall/JD",90,"3","~8 CNY declaration per parcel",6,2026-04-13,https://maisonlooks.com/en/spreadsheet/allchinabuy
+hoobuy,HooBuy,T2,"0% advertised zero service fee",90,"unpublished","~8 CNY declaration per parcel in most cases",3,2026-04-13,https://maisonlooks.com/en/spreadsheet/hoobuy
+usfans,USFans,T2,"0% official free purchasing service",90,"3-5","Billed as separate line on top of shipping",4,2026-04-13,https://maisonlooks.com/en/spreadsheet/usfans
+joyagoo,JoyaGoo,T2,"0% advertised free shopping agent",90,"Arrival photos included","Charged separately; no flat amount published",2,2026-04-13,https://maisonlooks.com/en/spreadsheet/joyagoo
+hipobuy,Hipobuy,T2,"0% advertised free shopping agent",90,"unpublished","~10 CNY declaration per parcel generally",2,2026-04-13,https://maisonlooks.com/en/spreadsheet/hipobuy
+lovegobuy,LoveGoBuy,T2,"0% confirmed in official help centre",60,"3-5","~8 CNY typical declaration per parcel",2,2026-04-13,https://maisonlooks.com/en/spreadsheet/lovegobuy
+pikobuy,PikoBuy,T2,"Currently 0 USD per user agreement",null,"Included (count unpublished)","Line dependent",4,2026-07-11,https://maisonlooks.com/en/spreadsheet/pikobuy
+lolobuy,LoloBuy,T2,"0 USD shopping-agent fee",180,"Usually 3-6","Line dependent",4,2026-07-11,https://maisonlooks.com/en/spreadsheet/lolobuy
+fansbuy,FansBuy,T2,"Standard service fee shown at checkout",90,"unpublished","Line dependent",4,2026-07-14,https://maisonlooks.com/en/spreadsheet/fansbuy
+sinabuy,SinaBuy,T2,"No added purchasing fee per fee page",300,"Appearance inspection","Billed separately per fee page",5,2026-07-14,https://maisonlooks.com/en/spreadsheet/sinabuy
