@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Buying Agent Public Policy Snapshot Row",
+  "type": "object",
+  "required": [
+    "slug",
+    "name",
+    "tier",
+    "service_fee_policy",
+    "free_storage_days",
+    "free_qc_photos",
+    "customs_fee_note",
+    "payment_methods_count",
+    "verified_at",
+    "reference_url"
+  ],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string", "minLength": 1 },
+    "tier": { "type": "string", "enum": ["T1", "T2", "T3"] },
+    "service_fee_policy": { "type": "string" },
+    "free_storage_days": { "type": ["integer", "null"], "minimum": 0 },
+    "free_qc_photos": { "type": "string" },
+    "customs_fee_note": { "type": "string" },
+    "payment_methods_count": { "type": "integer", "minimum": 0 },
+    "verified_at": { "type": "string", "format": "date" },
+    "reference_url": { "type": "string", "format": "uri" }
+  }
+}
