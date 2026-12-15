@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset in articles, research notes, or tooling, please cite it as below."
+title: "Cross-Border Chinese Buying Agent Public Policy Benchmark Dataset (2026)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+url: "https://maisonlooks.com/en/spreadsheet"
+repository-code: "https://github.com/maisonlooks/buying-agent-benchmark-data"
+authors:
+  - name: "MaisonLooks Research Team"
+    website: "https://maisonlooks.com/en"
+keywords:
+  - cross-border-ecommerce
+  - buying-agent
+  - logistics-benchmark
+  - warehouse-storage
+  - open-dataset
+abstract: >-
+  An open, machine-readable CC BY 4.0 dataset auditing published service fees,
+  complimentary warehouse storage windows, free QC photo allowances, customs
+  declaration notes, and supported payment methods across 18 active Chinese
+  cross-border buying agents.

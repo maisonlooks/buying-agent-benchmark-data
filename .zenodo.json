@@ -1,0 +1,41 @@
+{
+  "title": "Cross-Border Chinese Buying Agent Public Policy Benchmark Dataset (2026)",
+  "description": "<p>An open, machine-readable benchmark dataset auditing published service fees, complimentary warehouse storage windows, free quality-check (QC) photo allowances, customs declaration notes, and supported payment method counts across 18 active Chinese cross-border buying agents (Weidian, Taobao, Tmall, and 1688 sourcing services).</p><p>Unpublished or missing platform policies are explicitly encoded as <code>null</code> or <code>unpublished</code> rather than coerced to zero. Includes a JSON Schema (Draft 2020-12) and a zero-dependency Node.js reproduction script.</p><p>Live updated comparisons and daily FX markup calibrations are maintained at <a href=\"https://maisonlooks.com/en/spreadsheet\">MaisonLooks Agent Spreadsheets</a>.</p>",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "MaisonLooks Research Team",
+      "affiliation": "MaisonLooks"
+    }
+  ],
+  "keywords": [
+    "cross-border ecommerce",
+    "buying agent",
+    "logistics benchmark",
+    "international shipping",
+    "warehouse storage",
+    "open dataset",
+    "china sourcing",
+    "fx spread"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://maisonlooks.com/en/spreadsheet",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://maisonlooks.github.io/storage-qc-policy-benchmark.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://github.com/maisonlooks/parcel-landed-cost",
+      "relation": "isReferencedBy",
+      "resource_type": "software"
+    }
+  ]
+}
